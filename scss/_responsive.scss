@@ -1,0 +1,53 @@
+@media (max-width: $bp-tablet) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+
+    nav ul {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+
+    &__text {
+      p {
+        margin-inline: auto;
+      }
+
+      .btn-jdm {
+        justify-content: center;
+      }
+    }
+
+    &__img {
+      order: -1;
+      max-width: 340px;
+    }
+  }
+
+  .cards {
+    padding-block: 2.5rem 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding-inline: 1rem;
+
+    nav ul {
+      gap: 0.75rem;
+    }
+  }
+
+  .cards__title {
+    font-size: 1.35rem;
+  }
+
+  .card {
+    padding-inline: 1.2rem;
+  }
+}

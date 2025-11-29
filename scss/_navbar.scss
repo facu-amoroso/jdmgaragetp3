@@ -1,0 +1,50 @@
+.navbar {
+  background-color: $color-dark;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  @include flex-center(row, space-between, center, 1.5rem);
+
+  &__logo {
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $color-primary;
+    font-size: 1.1rem;
+  }
+
+  nav {
+    ul {
+      list-style: none;
+      @include flex-center(row, flex-end, center, 1.5rem);
+
+      li {
+        a {
+          font-size: 0.85rem;
+          text-transform: uppercase;
+          letter-spacing: 0.09em;
+          position: relative;
+          padding-block: 0.2rem;
+
+          &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -0.25rem;
+            width: 0;
+            height: 2px;
+            background-color: $color-primary;
+            transition: width 0.2s ease;
+          }
+
+          &:hover::after {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}

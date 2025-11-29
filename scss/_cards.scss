@@ -1,0 +1,59 @@
+.cards {
+  padding: 3rem min(5vw, 3rem) 4rem;
+  background-color: $color-bg;
+
+  &__title {
+    text-align: center;
+    font-size: clamp(1.6rem, 3vw, 2rem);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 2.5rem;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+  }
+}
+
+.card {
+  @include card-surface;
+  padding: 1.5rem 1.6rem 1.7rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+
+  img {
+    height: 150px;
+    object-fit: contain;
+  }
+
+  h3 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: $color-muted;
+    margin-bottom: 0.8rem;
+  }
+
+  .card__btn {
+    @extend .btn-base;
+    font-size: 0.85rem;
+    padding-inline: 1.4rem;
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.65);
+    border-color: rgba(230, 73, 70, 0.5);
+  }
+}
