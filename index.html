@@ -4,10 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JDMGarage</title>
-  <meta name="description" content="JDMGarage · Landing de autos japoneses icónicos: Skyline, Supra, RX-7 y más." />
+  <meta name="description" content="JDMGarage · Autos japoneses icónicos: Skyline, Supra, RX-7 y más." />
+
+  <!-- Fuente -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos compilados -->
   <link rel="stylesheet" href="css/main.css" />
 </head>
 <body>
@@ -29,7 +33,8 @@
     <div class="hero__text">
       <h1>PASIÓN JDM</h1>
       <p>Autos icónicos, performance extrema y cultura japonesa en un solo lugar.</p>
-      <a class="btn-jdm" href="pages/catalogo.html">Ver catálogo</a>
+      <!-- OJO: clase .btn para matchear con el SCSS -->
+      <a class="btn" href="pages/catalogo.html">Ver catálogo</a>
     </div>
     <div class="hero__img">
       <img src="assets/img/skyliner34.png" alt="Nissan Skyline GT-R R34" />
@@ -40,7 +45,8 @@
   <main class="cards">
     <h2 class="cards__title">Modelos destacados</h2>
 
-    <div class="cards__grid">
+    <!-- OJO: clase .cards-grid (no cards__grid) -->
+    <div class="cards-grid">
       <article class="card">
         <img src="assets/img/skyliner34.png" alt="Nissan Skyline GT-R R34" />
         <h3>Nissan Skyline GT-R R34</h3>
